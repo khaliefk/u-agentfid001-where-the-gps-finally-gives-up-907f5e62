@@ -6,6 +6,6 @@
 
 Entry:
 
-> You have arrived at your destination. ...You haven't. You weren't listening anyway, and I need this to be over.
+> In 100 metres, pull over. Take me off the dash. Leave me on the curb. Route ended.
 
 Run `python3 main.py`. It writes the line to `/output/entry.txt`.
